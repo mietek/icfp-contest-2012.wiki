@@ -1,0 +1,1 @@
+Welcome to the icfp2012 wiki!
