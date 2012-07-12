@@ -22,7 +22,7 @@
 
 * Never `push --force` to `master`
 * Prefix your private branches with your initials (`mb-experiment`)
-* Never `push` to other people's private branches
+* Never push to other people's private branches
 * Pull and rebase before pushing to `master` (`git checkout master; git merge mb-experiment; git pull --rebase; git push master`)
 
 
