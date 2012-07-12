@@ -44,13 +44,13 @@
 * Luke Randall ([lukerandall](https://github.com/lukerandall))
 * Will Roe ([wjlroe](https://github.com/wjlroe))
 * Rafał Rzepecki (divide, [dividedmind](https://github.com/dividedmind))
+* Gabriel Sztorc ([gsz](https://github.com/gsz))
 
 
 ### Unconfirmed
 
 * Artur Janc
 * Wojtek Ogrodowczyk
-* Gabriel Sztorc
 * Edward Tate
 * Tomasz Wróblewski
 
