@@ -4,6 +4,15 @@
 * [View Log](http://varsztat.com/leastfixed/irc.log)
 
 
+## Development Box
+
+* 16-core 32GB RAM 256GB SSD
+* Debian 7 Wheezy i386
+* GHC 7.4.1 and Haskell Platform 2012.02
+* SSH to `box.leastfixed.com` using your GitHub username
+* Change the default password `alonzoisourchurch`
+
+
 ## Team
 
 ### Confirmed Attending
