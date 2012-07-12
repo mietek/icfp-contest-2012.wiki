@@ -19,11 +19,13 @@
 
 * Miëtek Bak ([mietek](https://github.com/mietek))
 * Alek Balicki ([alistra](https://github.com/alistra))
+* John Else ([johnelse](https://github.com/johnelse))
 * Arek Flinik ([blax](https://github.com/blax))
 * Matthias Görgens ([matthiasgoergens](https://github.com/matthiasgorgens))
 * Tom Jaguarpaw (plat0, [tomjaguarpaw](https://github.com/tomjaguarpaw))
 * Maciej Kotowicz (comak, [mak](https://github.com/mak))
 * Tomasz Łoszko ([edhell](https://github.com/edhell))
+* Jakub Michaliszyn (jmi, [clfp-jami](https://github.com/clfp-jami))
 * Patryk Obara (pobara, [dreamer](https://github.com/dreamer))
 * Luke Randall ([lukerandall](https://github.com/lukerandall))
 * Will Roe ([wjlroe](https://github.com/wjlroe))
@@ -32,9 +34,7 @@
 
 ### Unconfirmed
 
-* John Else ([johnelse](https://github.com/johnelse))
 * Artur Janc
-* Jakub Michaliszyn (jmi, [clfp-jami](https://github.com/clfp-jami))
 * Wojtek Ogrodowczyk
 * Gabriel Sztorc
 * Edward Tate
