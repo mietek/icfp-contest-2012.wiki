@@ -33,7 +33,7 @@
 ### Unconfirmed
 
 * Artur Janc
-* Jakub Michaliszyn
+* Jakub Michaliszyn (jmi, [clfp-jami](https://github.com/clfp-jami))
 * Wojtek Ogrodowczyk
 * Gabriel Sztorc
 * Edward Tate
