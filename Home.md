@@ -20,6 +20,7 @@
 
 ## Git Etiquette
 
+* Set up git (`git config --global user.name "Miëtek Bak"; git config --global user.email "mietek@varsztat.com"`)
 * Never `push --force` to `master`
 * Prefix your private branches with your initials (`mb-experiment`)
 * Never push to other people's private branches
