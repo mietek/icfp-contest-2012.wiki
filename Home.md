@@ -34,7 +34,7 @@
 * Alek Balicki ([alistra](https://github.com/alistra))
 * John Else ([johnelse](https://github.com/johnelse))
 * Arek Flinik ([blax](https://github.com/blax))
-* Felipe Franciosi ([frianciozzy](https://github.com/frianciozzy]))
+* Felipe Franciosi ([frianciozzy](https://github.com/frianciozzy))
 * Matthias Görgens ([matthiasgoergens](https://github.com/matthiasgorgens))
 * Tom Jaguarpaw (plat0, [tomjaguarpaw](https://github.com/tomjaguarpaw))
 * Maciej Kotowicz (comak, [mak](https://github.com/mak))
