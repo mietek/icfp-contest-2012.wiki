@@ -6,7 +6,7 @@
 
 ## IRC Channel
 
-* Join #leastfixed on Freenode
+* Join `#leastfixed` on Freenode
 * View the [channel log](http://varsztat.com/leastfixed/irc.log)
 
 
