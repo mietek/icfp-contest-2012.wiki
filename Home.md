@@ -32,6 +32,7 @@
 
 ### Unconfirmed
 
+* John Else ([johnelse](https://github.com/johnelse))
 * Artur Janc
 * Jakub Michaliszyn (jmi, [clfp-jami](https://github.com/clfp-jami))
 * Wojtek Ogrodowczyk
