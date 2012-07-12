@@ -1,16 +1,29 @@
-## IRC
+## ICFP Programming Contest 2012
+
+* [Register](http://www.eventbrite.co.uk/custombutton?eid=3795287808) as a member of The Church of the Least Fixed Point
+* View the [contest page](http://icfpcontest2012.wordpress.com)
+
+
+## IRC Channel
 
 * Join #leastfixed on Freenode
-* [View Log](http://varsztat.com/leastfixed/irc.log)
+* View the [channel log](http://varsztat.com/leastfixed/irc.log)
 
 
 ## Development Box
 
-* 16-core 32GB RAM 256GB SSD
-* Debian 7 Wheezy i386
-* GHC 7.4.1 and Haskell Platform 2012.02
-* SSH to `box.leastfixed.com` using your GitHub username
-* Change the default password `alonzoisourchurch`
+* Share a 16-core 32GB RAM 256GB SSD system, with Debian 7 Wheezy i386, GHC 7.4.1, and Haskell Platform 2012.02
+* Connect to `box.leastfixed.com` using SSH
+* Log in using your GitHub username and the default password `alonzoisourchurch`
+* Change the password and set up public key authentication
+
+
+## Git Etiquette
+
+* Never `push --force` to `master`
+* Prefix your private branches with your initials (`mb-experiment`)
+* Never `push` to other people's private branches
+* Pull and rebase before pushing to `master` (`git checkout master; git merge mb-experiment; git pull --rebase; git push master`)
 
 
 ## Team
@@ -21,6 +34,7 @@
 * Alek Balicki ([alistra](https://github.com/alistra))
 * John Else ([johnelse](https://github.com/johnelse))
 * Arek Flinik ([blax](https://github.com/blax))
+* Felipe Franciosi ([frianciozzy](https://github.com/frianciozzy]))
 * Matthias Görgens ([matthiasgoergens](https://github.com/matthiasgorgens))
 * Tom Jaguarpaw (plat0, [tomjaguarpaw](https://github.com/tomjaguarpaw))
 * Maciej Kotowicz (comak, [mak](https://github.com/mak))
