@@ -19,4 +19,4 @@ where
 
   MAP_DUMP is the whole map after the mining (multiline), printed in the input format described in task.pdf
 
-  File should end with a new line.
+  Output should end with a new line.
