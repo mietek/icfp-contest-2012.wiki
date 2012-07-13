@@ -4,7 +4,7 @@
 
 validator should read robot command string from stdin
     
-./validator -vv map.file
+    ./validator -vv map.file
 
 where
 
