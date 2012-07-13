@@ -1,1 +1,1 @@
-TODO
+No lambdas -> the solution is "A".
