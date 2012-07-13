@@ -1,8 +1,22 @@
-### Output format for the validator:
+## Validators validation
+
+### Input format for the validators:
+
+    ./validator -vv map.file answer
+where
+
+  map.file is a file containing a map, in the input format described in task.pdf
+ 
+  answer is the robot commands string, in the format described in task.pdf
+
+
+### Output format for the validators:
     FINAL_SCORE
     MAP_DUMP
 where 
 
   FINAL_SCORE is an integer, score from the map
 
-  MAP_DUMP is the whole map after the mining (multiline), printed in the input format described in task.pdf 
+  MAP_DUMP is the whole map after the mining (multiline), printed in the input format described in task.pdf
+
+  File should end with a new line.
