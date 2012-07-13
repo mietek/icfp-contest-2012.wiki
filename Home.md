@@ -42,6 +42,7 @@
 * Tomasz Łoszko ([edhell](https://github.com/edhell))
 * Jakub Michaliszyn (jmi, [clfp-jami](https://github.com/clfp-jami))
 * Patryk Obara (pobara, [dreamer](https://github.com/dreamer))
+* Wojtek Ogrodowczyk ([sharnik](https://github.com/sharnik))
 * Luke Randall (lrndll, [lukerandall](https://github.com/lukerandall))
 * Will Roe ([wjlroe](https://github.com/wjlroe))
 * Rafał Rzepecki (divide, [dividedmind](https://github.com/dividedmind))
@@ -51,7 +52,6 @@
 ### Unconfirmed
 
 * Artur Janc
-* Wojtek Ogrodowczyk
 * Edward Tate
 * Tomasz Wróblewski
 
