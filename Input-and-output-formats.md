@@ -4,7 +4,7 @@
 
 Validator should the read robot command string from stdin
     
-   echo answer | ./validator -vv map.file
+    echo answer | ./validator -vv map.file
 
 where
 
