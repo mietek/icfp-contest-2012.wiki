@@ -52,7 +52,6 @@
 ### Unconfirmed
 
 * Artur Janc
-* Edward Tate
 * Tomasz Wróblewski
 
 
@@ -64,3 +63,4 @@
 * Tomek Kłak
 * Paul Oliver
 * Filip Sieczkowski
+* Edward Tate
