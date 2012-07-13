@@ -2,7 +2,7 @@
 
 ### Input format for the validators:
 
-Validator should the read robot command string from stdin
+Validator should read the robot command string from stdin
     
     echo answer | ./validator -vv map.file
 
