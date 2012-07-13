@@ -42,7 +42,7 @@
 * Tomasz Łoszko ([edhell](https://github.com/edhell))
 * Jakub Michaliszyn (jmi, [clfp-jami](https://github.com/clfp-jami))
 * Patryk Obara (pobara, [dreamer](https://github.com/dreamer))
-* Luke Randall ([lukerandall](https://github.com/lukerandall))
+* Luke Randall (lrndll, [lukerandall](https://github.com/lukerandall))
 * Will Roe ([wjlroe](https://github.com/wjlroe))
 * Rafał Rzepecki (divide, [dividedmind](https://github.com/dividedmind))
 * Gabriel Sztorc ([gsz](https://github.com/gsz))
