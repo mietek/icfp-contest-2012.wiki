@@ -1,10 +1,10 @@
-Task I1. [mietek robi?] Uzupełnić i przetestować opis planszy - szczególnie trampolin i brody.
+Task Input1. [mietek robi?] Uzupełnić i przetestować opis planszy - szczególnie trampolin i brody.
 
-Task I2. [blax] Obsługa holambd.
+Task Input2. [blax] Obsługa holambd.
 
-Task C. Napisać funkcję wyszukującą kamienie, których położenie możemy zmienić (przesuwając kamień w bok lub spuszczając w dół).
+Task Rocks. Write a function in hs that finds rocks that can be moved (horizontally or vercrically).
 
-Taks D. Wyszukiwanie pól na planszy, do których nie da się dojść choćby nie wiem, co. (Szczególnie zablokowanych lambd na po ruchach).
+Taks Deadlock Detection. Write a function that finds places on the board that cannot be reach (especially lamdab) in any number of moves.
 
 Task E. Wymyślenie systemu gromadzenia statystyk typu "spośród sprawdzonych dotychczas 100 strategii, na pierwszy 50 ruchach najlepiej działała ta"
 
