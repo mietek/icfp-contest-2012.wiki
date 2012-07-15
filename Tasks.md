@@ -1,32 +1,14 @@
-	14:58 < jmi-home> 1. dobrej obsługi trampolin (funkcji isTrampoline w haskellu np)
+Task A. [mietek robi?] Uzupełnić i przetestować opis planszy - szczególnie trampolin i brody.
+Task B. [blax] Obsługa holambd.
+Task C. Napisać funkcję wyszukującą kamienie, których położenie możemy zmienić (przesuwając kamień w bok lub spuszczając w dół).
+Taks D. Wyszukiwanie pól na planszy, do których nie da się dojść choćby nie wiem, co. (Szczególnie zablokowanych lambd na po ruchach).
+Task E. Wymyślenie systemu gromadzenia statystyk typu "spośród sprawdzonych dotychczas 100 strategii, na pierwszy 50 ruchach najlepiej działała ta"
+Task F. Figure out how to make more flexible version of calculate_cost (libvm.c) that can be adjust while runing the solver
+Task G. A function that check if a given move is not very stupid (pushing walls is stupid).
+Task R. Provide a system that runs tests in more efficient way. For example, some partial results can be stored in a queue
+Taks L. Generalize the Dijkstra algorithm - consider, f.e., negative costs for lambdas.
 
-	14:58 < jmi-home> 2. obsługi brody
 
-	14:58 < jmi-home> 3. obsługi lambd wyższego rzędu
-
-	14:59 < jmi-home> 4. znajdowania kamieni do przesuwania
-
-	15:00 < jmi-home> 5. rozpoznawania blokad i niedostępnych części planszy
-
-	15:02 < jmi-home> 6. systemu gromadzenia statystyk typu "spośród sprawdzonych dotychczas 100 strategii, na pierwszy 50 ruchach najlepiej działała ta"
-
-	15:02 < jmi-home> 7. fajnie by było mieć funkcję calculate_cost w haskellu i móc podmieniać
-	15:03 < jmi-home> w trakcie działania, znaczy
-	15:03 < blax> tzn żeby dynamicznie zmieniała strategię?
-	15:03 < jmi-home> no, np. w zależości od pozostałego życia robota, żeby go nie utopić, a czasem zamoczyć
-
-	15:04 < jmi-home> 8. przydałoby się systematycze odrzucanie nic nie dająch ruchów w stylu pchanie ściany albo wail w sytuacji, gdy nic nie spada
-	15:05 < jmi-home> wersia b: nic w zasięgu
-
-	15:05 < blax> Przede wszystkim trzeba dopisać do (jednego, oficjalnego) walidatora holambd
-	15:06 < blax> i może to zrobię po prostu
-	15:06 < blax> żeby nie blokowało nas
-	15:07 < blax> ad 6. to mogłoby się też tyczyć losowych ruchów (informacja że w jakimś konkretnym miejscu jeden krok w lewo podwyższa oczekiwany wynik o kilkadziesiąt procent jest też cenna)
-	15:13 < blax> jak się odpala te unittesty?
-
-	15:13 < jmi-home> 9. zrobić funkcę odpalającą kolejne testy z różnymi seedami i parametrami, najlepiej inteligentnie, tzn. niekoniecznie zaczynającą każdy test od zera
-
-	15:13 < jmi-home> 10. pomyśleć nad wersją dijkstry, która nie idzie tylko do pierwszej lambdy, np. dającą koszt -10 za pole z lambdą ale nie kończąc na tym pracy
 
 	15:13 < jmi-home> 11. przepisać dijkstrę tak, bo lepiej liczył koszty
 
