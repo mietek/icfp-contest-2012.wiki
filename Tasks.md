@@ -1,6 +1,6 @@
-Task A. [mietek robi?] Uzupełnić i przetestować opis planszy - szczególnie trampolin i brody.
+Task I1. [mietek robi?] Uzupełnić i przetestować opis planszy - szczególnie trampolin i brody.
 
-Task B. [blax] Obsługa holambd.
+Task I2. [blax] Obsługa holambd.
 
 Task C. Napisać funkcję wyszukującą kamienie, których położenie możemy zmienić (przesuwając kamień w bok lub spuszczając w dół).
 
@@ -16,14 +16,8 @@ Task R. Provide a system that runs tests in more efficient way. For example, som
 
 Taks L. Generalize the Dijkstra algorithm - consider, f.e., negative costs for lambdas.
 
+Task CyC. - Cycle detection and elimination.
 
+Task S. Write a function that checks if a given move will not result in a deadlock, f.e. walking under a rock.
 
-	15:13 < jmi-home> 11. przepisać dijkstrę tak, bo lepiej liczył koszty
-
-	15:13 < jmi-home> 12. zrobić wykrywanie i eliminację cykli - obecnie często solver kręci się w kółko
-
-	15:13 < jmi-home> 13.  zabronić wchodzenia pod kamień jak się nie ma gdzie uciec
-
-	15:13 < jmi-home> 14. detekcja potencjalnych blokad
-
-	15:13 < jmi-home> 15. walka z powodzią
+Task Z. Extend the dijkstra algorithm to consider the flood...
