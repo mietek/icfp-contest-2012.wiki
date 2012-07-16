@@ -12,7 +12,7 @@
 <tr><td>contest4</td><td>0 [324]</td></tr>
 <tr><td>contest5</td><td>0 [219]</td></tr>
 <tr><td>contest6</td><td>0 [114]</td></tr>
-<tr><td>contest7</td></tr>
+<tr><td>contest7</td><td>0 [406]</td></tr>
 <tr><td>contest8</td></tr>
 <tr><td>contest9</td></tr>
 <tr><td>flood1</td><td>0 [248]</td></tr>
