@@ -3,7 +3,7 @@
 <tr><td>beard1</td><td>0 [93]</td></tr>
 <tr><td>beard2</td><td>0 [25]</td></tr>
 <tr><td>beard3</td><td>0 [19]</td></tr>
-<tr><td>beard4</td></tr>
+<tr><td>beard4</td><td>0 [13]</td></tr>
 <tr><td>beard5</td></tr>
 <tr><td>contest1</td></tr>
 <tr><td>contest10</td></tr>
