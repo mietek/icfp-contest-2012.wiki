@@ -10,7 +10,7 @@
 <tr><td>contest2</td><td>0 [629]</td><td>123 [629]</td><td>0 [629]</td><td>123 [629]</td></tr>
 <tr><td>contest3</td><td>0 [553]</td><td>128 [553]</td><td>0 [553]</td><td>128 [553]</td></tr>
 <tr><td>contest4</td><td>0 [324]</td><td>319 [324]</td><td>0 [324]</td><td>319 [324]</td></tr>
-<tr><td>contest5</td><td>0 [219]</td><td>718 [219]</td><td>0 [219]</td></tr>
+<tr><td>contest5</td><td>0 [219]</td><td>718 [219]</td><td>0 [219]</td><td>718 [219]</td></tr>
 <tr><td>contest6</td><td>0 [114]</td><td>625 [114]</td><td>0 [114]</td></tr>
 <tr><td>contest7</td><td>0 [406]</td><td>0 [406]</td><td>0 [406]</td></tr>
 <tr><td>contest8</td><td>0 [58]</td><td>1221 [58]</td><td>0 [58]</td></tr>
