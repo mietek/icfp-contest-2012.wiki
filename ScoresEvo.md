@@ -1,5 +1,5 @@
 <table>
-<tr><th>Map</th></tr>
+<tr><th>Map</th><th>1983ad1f1f</th></tr>
 <tr><td>beard1</td></tr>
 <tr><td>beard2</td></tr>
 <tr><td>beard3</td></tr>
@@ -20,7 +20,7 @@
 <tr><td>flood3</td></tr>
 <tr><td>flood4</td></tr>
 <tr><td>flood5</td></tr>
-<tr><td>horock1</td></tr>
+<tr><td>horock1</td><td>116 [23]</td></tr>
 <tr><td>horock2</td></tr>
 <tr><td>horock3</td></tr>
 <tr><td>trampoline1</td></tr>
