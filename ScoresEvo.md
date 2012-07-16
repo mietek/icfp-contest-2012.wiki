@@ -1,5 +1,5 @@
 <table>
-<tr><th>Map</th><th>1983ad1f1f</th><th>5976f624b6</th></tr>
+<tr><th>Map</th><th>1983ad1f1f</th><th>5976f624b6</th><th>6855ff745d</th></tr>
 <tr><td>beard1</td><td>133 [115]</td><td>249 [115]</td></tr>
 <tr><td>beard2</td><td>250 [27]</td><td>489 [27]</td></tr>
 <tr><td>beard3</td><td>364 [19]</td><td>456 [19]</td></tr>
@@ -20,7 +20,7 @@
 <tr><td>flood3</td><td>248 [56]</td><td>438 [56]</td></tr>
 <tr><td>flood4</td><td>70 [14]</td><td>153 [14]</td></tr>
 <tr><td>flood5</td><td>135 [94]</td><td>189 [94]</td></tr>
-<tr><td>horock1</td><td>116 [23]</td><td>179 [23]</td></tr>
+<tr><td>horock1</td><td>116 [23]</td><td>179 [23]</td><td>206 [23]</td></tr>
 <tr><td>horock2</td><td>2 [36]</td><td>211 [36]</td></tr>
 <tr><td>horock3</td><td>148 [19]</td><td>445 [19]</td></tr>
 <tr><td>trampoline1</td><td>252 [88]</td><td>280 [88]</td></tr>
