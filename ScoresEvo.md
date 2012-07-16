@@ -23,7 +23,7 @@
 <tr><td>horock1</td><td>116 [23]</td></tr>
 <tr><td>horock2</td><td>2 [36]</td></tr>
 <tr><td>horock3</td><td>148 [19]</td></tr>
-<tr><td>trampoline1</td></tr>
+<tr><td>trampoline1</td><td>252 [88]</td></tr>
 <tr><td>trampoline2</td></tr>
 <tr><td>trampoline3</td></tr>
 </table>
