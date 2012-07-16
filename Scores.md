@@ -11,7 +11,7 @@
 <tr><td>contest3</td><td>0 [553]</td></tr>
 <tr><td>contest4</td><td>0 [324]</td></tr>
 <tr><td>contest5</td><td>0 [219]</td></tr>
-<tr><td>contest6</td></tr>
+<tr><td>contest6</td><td>0 [114]</td></tr>
 <tr><td>contest7</td></tr>
 <tr><td>contest8</td></tr>
 <tr><td>contest9</td></tr>
