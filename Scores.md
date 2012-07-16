@@ -11,7 +11,7 @@
 <tr><td>contest3</td><td>128 [553]</td><td>128 [553]</td><td>275 [1]</td><td>275 [1]</td><td>!0 [564]</td><td>!0 [564]</td></tr>
 <tr><td>contest4</td><td>319 [324]</td><td>319 [324]</td><td>573 [225]</td><td>575 [1]</td><td>!0 [330]</td><td>!0 [330]</td></tr>
 <tr><td>contest5</td><td>718 [219]</td><td>718 [219]</td><td>718 [222]</td><td>0 [222]</td><td>!0 [222]</td><td>!0 [222]</td></tr>
-<tr><td>contest6</td><td>625 [114]</td><td>625 [114]</td><td>1163 [115]</td><td>0 [115]</td><td>!0 [115]</td></tr>
+<tr><td>contest6</td><td>625 [114]</td><td>625 [114]</td><td>1163 [115]</td><td>0 [115]</td><td>!0 [115]</td><td>!0 [115]</td></tr>
 <tr><td>contest7</td><td>0 [406]</td><td>0 [406]</td><td>867 [163]</td><td>0 [419]</td><td>!0 [419]</td></tr>
 <tr><td>contest8</td><td>1221 [58]</td><td>1221 [58]</td><td>1221 [58]</td><td>0 [58]</td><td>!0 [58]</td></tr>
 <tr><td>contest9</td><td>0 [33]</td><td>0 [33]</td><td>0 [33]</td><td>0 [33]</td><td>!0 [33]</td></tr>
