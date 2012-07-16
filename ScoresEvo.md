@@ -13,7 +13,7 @@
 <tr><td>contest5</td><td>106 [222]</td><td>401 [222]</td><td>606 [222]</td></tr>
 <tr><td>contest6</td><td>36 [115]</td><td>44 [115]</td><td>425 [115]</td></tr>
 <tr><td>contest7</td><td>147 [419]</td><td>353 [419]</td><td>429 [419]</td></tr>
-<tr><td>contest8</td><td>117 [58]</td><td>220 [58]</td></tr>
+<tr><td>contest8</td><td>117 [58]</td><td>220 [58]</td><td>254 [58]</td></tr>
 <tr><td>contest9</td><td>225 [33]</td><td>230 [33]</td></tr>
 <tr><td>flood1</td><td>121 [253]</td><td>174 [253]</td><td>137 [253]</td></tr>
 <tr><td>flood2</td><td>46 [174]</td><td>138 [174]</td><td>72 [174]</td></tr>
