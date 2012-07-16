@@ -4,7 +4,7 @@
 <tr><td>beard2</td><td>0 [25]</td><td>0 [25]</td><td>0 [25]</td><td>0 [25]</td></tr>
 <tr><td>beard3</td><td>0 [19]</td><td>0 [19]</td><td>0 [19]</td><td>0 [19]</td></tr>
 <tr><td>beard4</td><td>0 [13]</td><td>0 [13]</td><td>0 [13]</td><td>0 [13]</td></tr>
-<tr><td>beard5</td><td>0 [26]</td><td>535 [26]</td><td>0 [26]</td></tr>
+<tr><td>beard5</td><td>0 [26]</td><td>535 [26]</td><td>0 [26]</td><td>535 [26]</td></tr>
 <tr><td>contest1</td><td>0 [1499]</td><td>114 [1499]</td><td>0 [1499]</td></tr>
 <tr><td>contest10</td><td>0 [33]</td><td>0 [33]</td><td>0 [33]</td></tr>
 <tr><td>contest2</td><td>0 [629]</td><td>123 [629]</td><td>0 [629]</td></tr>
