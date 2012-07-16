@@ -1,6 +1,6 @@
 <table>
 <tr><th>Map</th><th>7988c3087f</th><th>85678c2075</th><th>d062876c61</th><th>1c16adf80c</th><th>6492d97d1d</th></tr>
-<tr><td>beard1</td><td>549 [93]</td><td>549 [93]</td><td>549 [115]</td><td>!0 [115]</td></tr>
+<tr><td>beard1</td><td>549 [93]</td><td>549 [93]</td><td>549 [115]</td><td>!0 [115]</td><td>!0 [115]</td></tr>
 <tr><td>beard2</td><td>0 [25]</td><td>0 [25]</td><td>0 [27]</td><td>!0 [27]</td></tr>
 <tr><td>beard3</td><td>0 [19]</td><td>0 [19]</td><td>0 [19]</td><td>0 [19]</td></tr>
 <tr><td>beard4</td><td>0 [13]</td><td>0 [13]</td><td>0 [13]</td><td>0 [13]</td></tr>
