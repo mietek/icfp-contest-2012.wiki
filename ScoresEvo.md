@@ -7,7 +7,7 @@
 <tr><td>beard5</td><td>-1 [27]</td><td>105 [27]</td></tr>
 <tr><td>contest1</td><td>114 [1536]</td><td>193 [1536]</td></tr>
 <tr><td>contest10</td><td>295 [33]</td></tr>
-<tr><td>contest2</td><td>132 [641]</td></tr>
+<tr><td>contest2</td><td>132 [641]</td><td>151 [641]</td></tr>
 <tr><td>contest3</td><td>76 [564]</td></tr>
 <tr><td>contest4</td><td>195 [330]</td></tr>
 <tr><td>contest5</td><td>106 [222]</td></tr>
