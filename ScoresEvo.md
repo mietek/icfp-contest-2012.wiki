@@ -14,7 +14,7 @@
 <tr><td>contest6</td><td>36 [115]</td></tr>
 <tr><td>contest7</td><td>147 [419]</td></tr>
 <tr><td>contest8</td><td>117 [58]</td></tr>
-<tr><td>contest9</td></tr>
+<tr><td>contest9</td><td>225 [33]</td></tr>
 <tr><td>flood1</td><td>121 [253]</td></tr>
 <tr><td>flood2</td><td>46 [174]</td></tr>
 <tr><td>flood3</td><td>248 [56]</td></tr>
