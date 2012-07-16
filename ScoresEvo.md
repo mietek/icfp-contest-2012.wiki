@@ -5,7 +5,7 @@
 <tr><td>beard3</td><td>364 [19]</td></tr>
 <tr><td>beard4</td><td>155 [13]</td></tr>
 <tr><td>beard5</td><td>-1 [27]</td></tr>
-<tr><td>contest1</td></tr>
+<tr><td>contest1</td><td>114 [1536]</td></tr>
 <tr><td>contest10</td></tr>
 <tr><td>contest2</td></tr>
 <tr><td>contest3</td></tr>
