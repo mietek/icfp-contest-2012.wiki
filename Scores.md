@@ -5,7 +5,7 @@
 <tr><td>beard3</td><td>0 [19]</td><td>0 [19]</td><td>0 [19]</td><td>0 [19]</td></tr>
 <tr><td>beard4</td><td>0 [13]</td><td>0 [13]</td><td>0 [13]</td><td>0 [13]</td></tr>
 <tr><td>beard5</td><td>535 [26]</td><td>535 [26]</td><td>536 [27]</td><td>0 [27]</td></tr>
-<tr><td>contest1</td><td>114 [1499]</td><td>114 [1499]</td><td>208 [1396]</td></tr>
+<tr><td>contest1</td><td>114 [1499]</td><td>114 [1499]</td><td>208 [1396]</td><td>212 [1]</td></tr>
 <tr><td>contest10</td><td>0 [33]</td><td>0 [33]</td><td>0 [33]</td></tr>
 <tr><td>contest2</td><td>123 [629]</td><td>123 [629]</td><td>123 [641]</td></tr>
 <tr><td>contest3</td><td>128 [553]</td><td>128 [553]</td><td>275 [1]</td></tr>
