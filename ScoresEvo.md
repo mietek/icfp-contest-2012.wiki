@@ -3,7 +3,7 @@
 <tr><td>beard1</td><td>133 [115]</td><td>249 [115]</td><td>400 [115]</td></tr>
 <tr><td>beard2</td><td>250 [27]</td><td>489 [27]</td><td>572 [27]</td></tr>
 <tr><td>beard3</td><td>364 [19]</td><td>456 [19]</td><td>468 [19]</td></tr>
-<tr><td>beard4</td><td>155 [13]</td><td>393 [13]</td></tr>
+<tr><td>beard4</td><td>155 [13]</td><td>393 [13]</td><td>464 [13]</td></tr>
 <tr><td>beard5</td><td>-1 [27]</td><td>105 [27]</td></tr>
 <tr><td>contest1</td><td>114 [1536]</td><td>193 [1536]</td></tr>
 <tr><td>contest10</td><td>295 [33]</td><td>302 [33]</td></tr>
