@@ -2,7 +2,7 @@
 <tr><th>Map</th><th>1983ad1f1f</th></tr>
 <tr><td>beard1</td><td>133 [115]</td></tr>
 <tr><td>beard2</td><td>250 [27]</td></tr>
-<tr><td>beard3</td></tr>
+<tr><td>beard3</td><td>364 [19]</td></tr>
 <tr><td>beard4</td></tr>
 <tr><td>beard5</td></tr>
 <tr><td>contest1</td></tr>
